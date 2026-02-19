@@ -232,6 +232,7 @@ class MathExpertAgent extends voice.Agent<UserData> {
     this.session.generateReply({
       instructions:
         'Introduce yourself briefly as the math expert and ask how you can help with their math question.',
+      toolChoice: 'none', // Prevent tool calls during greeting
     });
   }
 
@@ -279,6 +280,7 @@ class MainAgent extends voice.Agent<UserData> {
     this.session.generateReply({
       instructions:
         'Greet the user briefly in English. Mention you can search the web, do math, tell the time, and transfer to a math expert for complex calculations. Keep it short and friendly.',
+      toolChoice: 'none', // Prevent tool calls during greeting
     });
   }
 
